@@ -1,0 +1,5 @@
+*.o
+*.so
+scramble
+!include/scramble
+.vscode
